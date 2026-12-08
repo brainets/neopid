@@ -3,7 +3,7 @@
 Neural Oscillatory Partial Information Decomposition (NeOPID) can be used to break down information about about cognitive variables in neural oscillations into power/phase contributions and to quantify redundant and synergistic information in brain relations, from pairwise to higher-order interactions.NeOPID
 This repository contains the code and notebooks accompanying the paper:
 
-> *citation / DOI — to be added*
+> *Lima V, Marinazzo D and  Brovelli A (2027). A Spectral Partial Information Decomposition Framework for Quantifying Information About Cognitive Variables in Oscillatory Brain Networks. Journal of Neuroscience 25 November 2026, 46 (47) e0927262026; https://doi.org/10.1523/JNEUROSCI.0927-26.2026*
 
 We validated the approach on Kuramoto and Stuart–Landau oscillator networks, including a whole-brain model constrained by macaque anatomical connectivity. NeOPID accurately recovers ground-truth encoding schemes and reveals that phase relations and amplitude co-modulations act as complementary coding channels with both redundant and synergistic components. NeOPID further extends this decomposition to higher-order functional interactions, beyond pairwise relations, enabling the characterization of how cognitive information is collectively distributed across multiple oscillatory edges via redundant and synergistic encoding. To illustrate biological applicability, we applied NeOPID to local field potentials (LFPs) recorded from the macaque fronto-parietal network during a working memory task. In this dataset, NeOPID identified beta-band amplitude co-modulations as the primary carrier of stimulus information, and revealed that higher-order phase interactions exhibit both redundant and synergistic structure during the memory delay.
 
